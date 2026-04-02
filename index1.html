@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shinchan Homepage</title>
+    <style>
+        .nav-buttons {
+            margin: 8px 0;
+            font-size: 13px; /* 整体缩小字体 */
+        }
+        .nav-btn {
+            padding: 4px 10px;
+            margin-right: 8px;
+            font-size: 13px;
+            cursor: pointer;
+            background: #ffd700;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .nav-btn:hover {
+            background: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部头部 + 标题图片 -->
+    <header>
+        <img src="images/shin-chan-banner.jpg" alt="Shinchan Banner" width="800">
+
+        <!-- 跳转按钮放在图片下面、标题上面 -->
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='#game'">Shinchan: Shiro and the Coal Town Game</button>
+            <button class="nav-btn" onclick="location.href='#characters'">Characters</button>
+            <button class="nav-btn" onclick="location.href='#favorite'">Who's your favorite?</button>
+        </div>
+
+        <h1>Shinchan</h1>
+        <h3>CRAYON SHINCHAN THE NAUGHTY BOY</h3>
+        <hr>
+    </header>
+
+    <main>
+        <!-- 游戏介绍区 -->
+        <section id="game">
+            <h2>Shinchan: Shiro and the Coal Town Game Characters - Who's your favorite?</h2>
+            <p>Shinchan: Shiro and the Coal Town</p>
+            <p>Available on: Nintendo Switch and Windows PC</p>
+            <img src="images/shinchan-coal-town-poster.jpg" alt="Game Image" width="600">
+            <p>0:00 / 1:38</p>
+            <hr>
+        </section>
+
+        <!-- 角色介绍（带图片） -->
+        <section id="characters">
+            <h2>The Characters</h2>
+            <table border="1" width="100%" cellpadding="8">
+                <tr>
+                    <th colspan="2">Nohara Family & Friends</th>
+                </tr>
+
+                <tr>
+                    <td><img src="images/character-shinchan.png" width="120"></td>
+                    <td><b>Shinnosuke Nohara (Shinchan)</b><br>The mischievous 5-year-old protagonist known for his hilarious antics and love of choco chips.</td>
+                </tr>
+
+                <tr>
+                    <td><img src="images/character-misae.webp" width="120"></td>
+                    <td><b>Misae Nohara (Mom)</b><br>Shinchan’s short-tempered but loving mother, always trying to keep him in line.</td>
+                </tr>
+
+                <tr>
+                    <td><img src="images/character-hiroshi.webp" width="120"></td>
+                    <td><b>Hiroshi Nohara (Dad)</b><br>The laid-back father who works at a company and enjoys his evening beer.</td>
+                </tr>
+
+                <tr>
+                    <td><img src="images/character-himawari.png" width="120"></td>
+                    <td><b>Himawari (Sister)</b><br>The youngest of the Noharas. Loves shiny objects and brand-name goods. Smiles sideways, like Shinchan.</td>
+                </tr>
+
+                <tr>
+                    <td><img src="images/character-shiro.png" width="120"></td>
+                    <td><b>Yukino Nohara (Shiro)</b><br>The family dog - small, fluffy, and sometimes the most sensible member of the household.</td>
+                </tr>
+
+                <tr>
+                    <td><img src="images/character-toru-kazama.webp" width="120"></td>
+                    <td><b>Toru Kazama</b><br>The smart and responsible friend of Shinchan, often the voice of reason in the group.</td>
+                </tr>
+            </table>
+            <hr>
+        </section>
+
+        <!-- 表单（带图片 + 单选框 + 完全匹配PDF） -->
+        <section id="favorite">
+            <h2>Who's your favorite?</h2>
+            <form>
+                <p>
+                    <label>Who's your favorite character?</label> &nbsp; Shinchan
+                </p>
+
+                <p>Character not in the list? Write their name below:<br>
+                    <input type="text" size="40" placeholder="Enter character name">
+                </p>
+
+                <p>Why do you like this character?<br>
+                    <textarea rows="4" cols="60" placeholder="Write your reason here..."></textarea>
+                </p>
+
+                <h3>Tell us a bit more about yourself</h3>
+
+                <p>Your Name:<br>
+                    <input type="text" size="40"></p>
+
+                <p>Your Gender:<br>
+                    <input type="radio" name="gender" id="male" value="male">
+                    <label for="male">Male</label> &nbsp;&nbsp;
+                    <input type="radio" name="gender" id="female" value="female">
+                    <label for="female">Female</label>
+                </p>
+
+                <p>Your Date of Birth (dd.mm.yyyy):<br>
+                    <input type="text" size="20"></p>
+
+                <p>Your Email:<br>
+                    <input type="text" size="40"></p>
+
+                <br>
+                <button type="submit" style="padding: 6px 20px;">Submit</button>
+            </form>
+            <hr>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2026 Programming4</p>
+        <p>Contact: <a href="mailto:shinchan-lovers@justlearninghtml.com">shinchan-lovers@justlearninghtml.com</a></p>
+    </footer>
+
+</body>
+</html>
